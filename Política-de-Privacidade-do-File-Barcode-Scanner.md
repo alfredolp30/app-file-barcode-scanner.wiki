@@ -6,4 +6,4 @@ Para todos os arquivos buscamos os código de barras do tipo formato lineares IT
 
 Os códigos de barras lidos são mostrados explicitamente para o usuário e não armazenamos no dispotivos e nem compartilhamos essa informação. 
 
-Não utilizamos nenhuma outra informação dos arquivos e também não pedimos nenhuma permissão explicita para o usuário.
+Não utilizamos nenhuma outra informação dos arquivos e também não pedimos nenhuma permissão explicita para o usuário além do uso da câmera.
