@@ -1,4 +1,4 @@
-Atualizado no dia 27 de maio de 2019.
+Atualizado no dia 4 de novembro de 2019.
 
 ## O que coletamos (e porque coletamos)
 
